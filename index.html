@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesión</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="header">SG-SST Manager</div>
+
+    <div class="container">
+        <div class="box">
+
+            <img class="logo" src="SG-SST Manager.svg" alt="Logo">
+
+            <h2>Inicio de Sesión</h2>
+
+            <form id="loginForm">
+                <input type="email" placeholder="Correo electrónico" required>
+                <input type="password" placeholder="Contraseña" required>
+                <button class="btn" type="submit">Ingresar</button>
+            </form>
+
+            <div class="google-btn">
+                <svg width="22" height="22" viewBox="0 0 256 262">
+                    <path fill="#4285F4"
+                        d="M255.68 133.5c0-10.7-.86-18.5-2.72-26.6H130.5v48.4h71.95c-1.45 12.1-9.34 30.4-26.9 42.6l-.24 1.6 39.05 30.1 2.7.3c24.8-22.9 39.64-56.6 39.64-96.4z" />
+                    <path fill="#34A853"
+                        d="M130.5 261.1c35.8 0 65.8-11.8 87.8-32.1l-41.8-32.2c-11.2 7.7-26.3 13-46 13-35.3 0-65.4-23.4-76.1-55.6l-1.5.1-40.8 31.7-.5 1.4c21.8 43.3 66.7 72.7 119.9 72.7z" />
+                    <path fill="#FBBC05"
+                        d="M54.4 154.2c-2.8-8.1-4.4-16.8-4.4-25.8s1.6-17.7 4.3-25.8l-.1-1.7-41.4-32L12 67.1C4.3 82.6 0 100.6 0 119.8s4.3 37.2 12 52.7l42.4-33.3z" />
+                    <path fill="#EA4335"
+                        d="M130.5 50.5c24.9 0 41.7 10.7 51.3 19.6l37.4-36.6C196 12.6 166.3 0 130.5 0 77.3 0 32.4 29.4 10.6 72.7l42.4 33.2C65.1 73.9 95.2 50.5 130.5 50.5z" />
+                </svg>
+                <span>Inicia sesión con Google</span>
+            </div>
+
+            <p class="no-cuenta">
+                ¿No tienes una cuenta? <a href="registro.html">Regístrate aquí</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            window.location.href = "dashboard.html";
+        });
+    </script>
+
+</body>
+
+</html>
